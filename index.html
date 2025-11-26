@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go + TS Task Client</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Task Manager (Go API)</h1>
+        <p>Data diambil dari Go Backend.</p>
+        
+        <ul id="taskList" class="task-list">
+            <p id="loadingMsg">Memuat tugas dari server...</p>
+        </ul>
+        
+        <p id="errorMsg" class="error-msg" style="display: none;">
+            ⚠️ Gagal terhubung ke API Go. Pastikan server berjalan.
+        </p>
+    </div>
+    
+    <script src="script.js"></script> 
+</body>
+  </html>
