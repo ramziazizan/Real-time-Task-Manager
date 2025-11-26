@@ -1,0 +1,68 @@
+/* style.css (Task Client) */
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e6e9f0;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    max-width: 450px;
+    width: 90%;
+}
+
+h1 {
+    color: #007bff;
+    margin-bottom: 5px;
+}
+
+p {
+    margin-bottom: 20px;
+    color: #6c757d;
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.task-item:last-child {
+    border-bottom: none;
+}
+
+.status-completed {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.status-pending {
+    color: #ffc107;
+}
+
+#loadingMsg {
+    text-align: center;
+    font-style: italic;
+}
+
+.error-msg {
+    color: red;
+    text-align: center;
+    font-weight: bold;
+  }
